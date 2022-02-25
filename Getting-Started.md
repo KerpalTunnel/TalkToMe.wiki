@@ -3,5 +3,5 @@
 </p>
 
 <h1 align="center">
-Hello!
+Getting Started
 </h1>
